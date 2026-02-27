@@ -1,0 +1,31 @@
+# Build output
+MDK-ARM/test_DAP/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Binary files
+*.bin
+*.hex
+*.elf
+*.axf
+
+# Log files
+*.log
+
+# Configuration files that may contain secrets
+*.conf
+*.ini

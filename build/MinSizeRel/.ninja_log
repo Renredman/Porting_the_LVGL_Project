@@ -1,0 +1,27 @@
+# ninja log v5
+119	730	7922180159349346	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj	e4f44850a28f245d
+21	507	7922180157142185	CMakeFiles/test_DAP.dir/Core/Src/dma.c.obj	29faaf3518a969fb
+17	516	7922180157162248	CMakeFiles/test_DAP.dir/Core/Src/gpio.c.obj	c47368efd1179b90
+48	988	7922180161985556	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj	7a2351c109b0b3a0
+134	670	7922180158744382	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj	4829037e7d3cdb5a
+26	546	7922180157486640	CMakeFiles/test_DAP.dir/Core/Src/usart.c.obj	a6265a552c5932
+62	668	7922180158724286	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj	ce1e61466cc6cf62
+30	609	7922180158037285	CMakeFiles/test_DAP.dir/Core/Src/stm32g4xx_it.c.obj	24024dae01d3ddf6
+37	599	7922180157627142	CMakeFiles/test_DAP.dir/Core/Src/stm32g4xx_hal_msp.c.obj	fd50b29bd5ab591f
+110	674	7922180158797599	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj	395bccccdad4c86
+96	642	7922180158452908	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj	21fb72e57d5abbee
+125	671	7922180158744382	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj	f49e6ea036bb9750
+12	1803	7922526428104230	CMakeFiles/test_DAP.dir/User/project.c.obj	c416e04001099d41
+82	672	7922180158764484	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj	45aaf6c90a6ecbd1
+102	704	7922180159080038	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj	6a4b47ce4465e98a
+4	700	7922180159070036	CMakeFiles/test_DAP.dir/User/lcd.c.obj	b8bdab02bf5840b7
+38	1805	7922526428195790	CMakeFiles/test_DAP.dir/startup_stm32g431xx.s.obj	53a837a854252103
+54	702	7922180159050028	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj	67573bb2ee891a08
+43	706	7922180159080038	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj	8d54718b69a57a5f
+67	718	7922180159237641	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj	f7c852f1bd5bb7ad
+510	831	7922180160413251	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj	f76a2c781e9526df
+91	719	7922180159247645	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj	c5c459759c8fae64
+74	766	7922180159750962	CMakeFiles/test_DAP.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj	2322516fa27a5d37
+547	782	7922180159913817	CMakeFiles/test_DAP.dir/Core/Src/sysmem.c.obj	5c6388574911425
+517	786	7922180159973823	CMakeFiles/test_DAP.dir/Core/Src/system_stm32g4xx.c.obj	d32bec55145862bc
+599	896	7922180161028534	CMakeFiles/test_DAP.dir/Core/Src/syscalls.c.obj	f0125e9743df11e9
